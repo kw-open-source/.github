@@ -1,3 +1,7 @@
+<img width="796" height="320" alt="image" src="https://github.com/user-attachments/assets/b58f14c3-eeda-493c-85e1-a5455d0ebc31" />
+
+
+
 ## 📌 Introduction
 
 **KW 오픈소스 그룹**은 광운대학교 재학생들의 학교 생활에 도움을 줄 수 있는 다양한 소프트웨어들을 개발하고 관리하는 오픈소스 그룹입니다.
